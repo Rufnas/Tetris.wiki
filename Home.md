@@ -7,9 +7,8 @@
 **Red Social Multimedia** es una plataforma web diseñada para que los usuarios compartan, descubran e interactúen con contenido multimedia (imágenes, videos, películas, música) en una comunidad global. Inspirada en redes como Instagram, YouTube y Letterboxd, pero con un enfoque personalizado y funcionalidades únicas.  
 
 ### 🎯 **Objetivos**  
-- Permitir a los usuarios subir, organizar y etiquetar contenido multimedia.  
+- Permitir a los usuarios subir y organizar su lista de peliculas, series y canciones favoritas.  
 - Fomentar la interacción social mediante comentarios, likes y listas personalizadas.  
-- Ofrecer recomendaciones basadas en preferencias y algoritmos de descubrimiento.  
 
 ---
 
