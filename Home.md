@@ -15,7 +15,7 @@
 ## 🛠️ **Tecnologías Utilizadas**  
 | **Área**       | **Tecnologías**                          |  
 |----------------|------------------------------------------|  
-| **Frontend**   | HTML5/CSS3, JSP                          |  
+| **Frontend**   | HTML5/CSS3                               |  
 | **Backend**    | JavaEE                                   |  
 | **Base de Datos** | MySQL                                 |   
 | **Otros**      | GitHub                                   |  
