@@ -16,27 +16,18 @@
 ## 🛠️ **Tecnologías Utilizadas**  
 | **Área**       | **Tecnologías**                          |  
 |----------------|------------------------------------------|  
-| **Frontend**   | React.js, TailwindCSS, HTML5/CSS3        |  
-| **Backend**    | Node.js (Express), Python (Django)       |  
-| **Base de Datos** | MySQL, MongoDB (para contenido no estructurado) |  
-| **Multimedia** | Cloudinary (almacenamiento), FFmpeg (procesamiento de video) |  
-| **Otros**      | Docker, JWT (autenticación), GitHub Actions (CI/CD) |  
+| **Frontend**   | HTML5/CSS3, JSP                          |  
+| **Backend**    | JavaEE                                   |  
+| **Base de Datos** | MySQL                                 |   
+| **Otros**      | GitHub                                   |  
 
 ---
 
 ## ✨ **Funcionalidades Clave**  
-1. **Perfiles de Usuario**  
-   - Personalización con avatares, biografías y listas de favoritos.  
-   - Sistema de seguidores y seguidos.  
-2. **Gestión de Contenido**  
-   - Subida de fotos/videos con filtros y etiquetas.  
-   - Integración con APIs de películas/música (ej. TMDB, Spotify).  
-3. **Interacción Social**  
-   - Comentarios, reacciones y compartir posts.  
-   - Chat en tiempo real (WebSockets).  
-4. **Descubrimiento**  
-   - Búsqueda avanzada por categorías, hashtags o geolocalización.  
-   - Recomendaciones algorítmicas.  
+1. **Usuarios**   
+   - Permite, luego de iniciar sesion, ver todas las peliculas, series y canciones, asi como subir tus propias peliculas, series y canciones.
+2. **Admin**
+   - Estos usuarios pueden bloquear, banear y desbloquear usuarios asi como eliminar peliculas, series y canciones de usuarios para que no se puedan mostrar en la pagina.
 
 ---
 
@@ -52,33 +43,10 @@ red-social-multimedia/
 
 ---
 
-## 🚀 **Cómo Contribuir**  
-¡Tu ayuda es bienvenida! Sigue estos pasos:  
-1. **Clona el repositorio**:  
-   ```bash
-   git clone https://github.com/tu-usuario/red-social-multimedia.git
-   ```  
-2. **Configura el entorno**:  
-   - Instala dependencias con `npm install` (frontend) y `pip install -r requirements.txt` (backend).  
-3. **Ejecuta en local**:  
-   ```bash
-   docker-compose up  # Para levantar todos los servicios  
-   ```  
-4. **Envía un PR** con tus mejoras.  
-
----
-
 ## 📄 **Licencia**  
 Este proyecto está bajo licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.  
 
 ---
-
-## 📬 **Contacto**  
-¿Preguntas o sugerencias? ¡Contáctame!  
-- ✉️ Email: tucorreo@ejemplo.com  
-- 🐦 Twitter: [@tu-usuario](https://twitter.com/tu-usuario)  
-
---- 
 
 ### 🔗 **Enlaces Útiles**  
 - [Documentación API](https://github.com/tu-usuario/red-social-multimedia/wiki/API-Docs)  
